@@ -1,0 +1,137 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: radial-gradient(circle, #000000, #001a00);
+  color: #00ff88;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 30px;
+  background: black;
+  border-bottom: 2px solid #00ff88;
+}
+
+header h1 {
+  font-size: 50px;
+  color: #00ff88;
+  text-shadow: 0 0 20px #00ff88;
+}
+
+/* NAV */
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #00ff88;
+  margin: 15px;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px;
+  background: url("ben10-bg.jpg") no-repeat center;
+  background-size: cover;
+}
+
+.hero h2 {
+  font-size: 45px;
+  text-shadow: 0 0 20px #00ff88;
+}
+
+.hero button {
+  padding: 15px 30px;
+  background: #00ff88;
+  border: none;
+  font-size: 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: black;
+  color: #00ff88;
+  box-shadow: 0 0 20px #00ff88;
+  transform: scale(1.1);
+}
+
+/* SECTIONS */
+section {
+  padding: 50px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 32px;
+  text-shadow: 0 0 10px #00ff88;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  width: 250px;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(0, 255, 136, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid #00ff88;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: scale(1.1) rotate(2deg);
+  box-shadow: 0 0 25px #00ff88;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 10px;
+  font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  padding: 20px;
+  border-top: 2px solid #00ff88;
+}
+
+/* BACKGROUND ANIMATION */
+body::before {
+  content: "";
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, transparent, #00ff88 10%, transparent 20%);
+  animation: moveBg 10s linear infinite;
+  opacity: 0.05;
+}
+
+@keyframes moveBg {
+  from { transform: translate(0,0); }
+  to { transform: translate(-50%, -50%); }
+}
